@@ -1,10 +1,10 @@
 # Feature Ideas
 
-- README, LICENSE, and CONTRIBUTING files
-- Start a Django project
-- Set up prod and dev environments
-- Install USWDS and hook it up to the templates
-- Create unit tests and integration tests
+- DONE: README, LICENSE, and CONTRIBUTING files
+- DONE: Start a Django project
+- DONE: Set up prod and dev environments
+- DONE: Install USWDS and hook it up to the templates
+- DONE: Create unit tests and integration tests
 - Configure CSP
 - ADRs
 - Hook up dependency security scans to CI/CD
