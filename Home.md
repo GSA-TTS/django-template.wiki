@@ -18,3 +18,4 @@
 - DAP?
 - New Relic?
 - **git commit**
+- **Pytest, integrate CodeCov and improve code coverage**
