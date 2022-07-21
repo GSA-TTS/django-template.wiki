@@ -7,14 +7,14 @@
 - DONE: Create unit tests and integration tests
 - Configure CSP
 - ADRs
-- Hook up dependency security scans to CI/CD
-- Install linting and hook it up to CI/CD and pre-commit hook?
+- DONE: Hook up dependency security scans to CI/CD (for Github Actions)
+- DONE (in PR): Install linting and hook it up to CI/CD and pre-commit hook?
 - Install pa11y-ci and hook it up to CI/CD
-- Install OWASP ZAP and hook it up to CI/CD
+- DONE: Install OWASP ZAP and hook it up to CI/CD (for Github Actions)
 - Create boundary and data model compliance diagrams
-- Terraform for cloud.gov staging and prod spaces
-- Github Actions for CI/CD
-- CircleCI for CI/CD
+- **Terraform for cloud.gov staging and prod spaces**
+- DONE (on a branch): Github Actions for CI/CD
+- DONE (in PR): CircleCI for CI/CD
 - DAP?
 - New Relic?
-- git commit
+- **git commit**
