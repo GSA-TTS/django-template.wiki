@@ -10,7 +10,9 @@
 - DONE: Hook up dependency security scans to CI/CD (for Github Actions)
 - DONE (in PR): Install linting and hook it up to CI/CD and pre-commit hook?
 - Install pa11y-ci and hook it up to CI/CD
-- DONE: Install OWASP ZAP and hook it up to CI/CD (for Github Actions)
+- DONE: Hook up OWASP ZAP to CI/CD (for Github Actions)
+- DONE (on a branch): Configure OWASP ZAP for local scanning via docker-compose
+- DONE (on a branch): Use command-line options to select choices
 - Create boundary and data model compliance diagrams
 - **Terraform for cloud.gov staging and prod spaces**
 - DONE (on a branch): Github Actions for CI/CD
